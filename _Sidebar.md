@@ -7,3 +7,5 @@ create custom sidebar
 [Tony's page](https://github.com/StanfordCS194/spr26-Team-19/wiki/TONY'S-NEW-WIKI-PAGE)
 
 [Rydham's page](https://github.com/StanfordCS194/spr26-Team-19/wiki/Rydham's-page)
+
+[Caleb's page](https://github.com/StanfordCS194/spr26-Team-19/wiki/Caleb's-New-Page)
