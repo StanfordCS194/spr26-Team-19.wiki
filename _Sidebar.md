@@ -9,3 +9,5 @@ create custom sidebar
 [Rydham's page](https://github.com/StanfordCS194/spr26-Team-19/wiki/Rydham's-page)
 
 [Caleb's page](https://github.com/StanfordCS194/spr26-Team-19/wiki/Caleb's-New-Page)
+
+[Zaid's page](https://github.com/StanfordCS194/spr26-Team-19/wiki/Zaid's-Page)
