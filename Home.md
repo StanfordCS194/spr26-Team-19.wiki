@@ -22,6 +22,6 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses | Email
 --- | --- | --- | --- | --- | --- |
 Annie Lee | AI/ML, RL, NLP | Disciplined, creative, adaptable| Building front-end / full-stack | Sleep schedule | annieee@stanford.edu
 Tony Wang | Full-stack dev (Next.js, React, Postgres, etc.) + ML | Fast-moving | Shipping to production | Lower-level systems | wangtony@stanford.edu
-Rydham Goyal | AI, Machine Learning, Programming, GUI skills | Loves learning new programming languages | MatLAB | bad memory | rydham@stanford.edu
+Rydham Goyal | AI/ML, AI agents, Enterprise Systems | Product-focused builder | Become better at Shipping fast | Full-stack programming | rydham@stanford.edu
 Caleb Ketchum | Project Management, Familiarity with PCBs and breakout boards | Loves building things | Programming projects, team building | Short term memory | cketchum@stanford.edu
 Zaid Akhtar | Design/Frontend/Product | Love designing experiences/systems/things | Full-stack | Busy quarter, caught up in a lot | zaid26@stanford.edu
