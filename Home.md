@@ -12,8 +12,10 @@ Consumers want to be entertained. With AI making it faster to build and ship, we
 ## Our Team
 | | | | | | 
 |---|---|---|---|---|
-| <img src="headshots/Headshot_Caleb.png" width="130"> | <img src="headshots/Headshot_Annie.PNG" width="130"> | <img src="headshots/Headshot_Tony.jpg" width="130"> | <img src="headshots/Headshot_Rydham.jpg" width="130"> | <img src="headshots/Headshot_Zaid.png" width="130"> |
-| Caleb | Annie | Tony | Rydham | Zaid 
+| <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Caleb.png?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Annie.PNG?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Tony.jpg?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Rydham.jpg?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Zaid.png?raw=true" width="130"> |
+| :---: | :---: | :---: | :---: | :---: |
+| Caleb | Annie | Tony | Rydham | Zaid |
+
 
 Team Music: Super Mario Theme Song
 
