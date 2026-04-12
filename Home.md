@@ -7,7 +7,7 @@ Team Name: CARTZ
 Team Logo: 🎮
 
 ## Synopsis of Project 
-Consumers want to be entertained. With AI making it faster to build and ship, we can create an infinite scroll of mini games that users can drop into instantly. Instead of passively watching, people are constantly interacting, moving from one short, lightweight game to the next.
+Adapt-Ed is a dynamic educational game for learning high-level libraries like NumPy and Pandas based on a student’s skill, pace, and competitive drive. Instead of a fixed curriculum, LLMs identify where the student’s learning is falling short and generate new challenges to help fill that gap. Every character, puzzle, dialogue is a new learning opportunity. 
 
 ## Our Team
 | | | | | |
