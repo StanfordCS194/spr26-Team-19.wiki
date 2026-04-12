@@ -12,7 +12,7 @@ Adapt-Ed is a dynamic educational game for learning high-level libraries like Nu
 ## Our Team
 | | | | | |
 |---|---|---|---|---|
-| <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Caleb.png?raw=true" width="130" height="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Annie.PNG?raw=true" width="130" height="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Tony.jpg?raw=true" width="130" height="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Rydham.jpg?raw=true" width="130" height="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Zaid.png?raw=true" width="130" height="130"> |
+| <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Caleb.png?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Annie.PNG?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Tony.jpg?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Rydham.jpg?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Zaid.png?raw=true" width="130"> |
 | Caleb | Annie | Tony | Rydham | Zaid |
 
 
