@@ -26,3 +26,7 @@ Tony Wang | Full-stack dev (Next.js, React, Postgres, etc.) + ML | Fast-moving |
 Rydham Goyal | AI/ML, AI agents, Enterprise Systems | Product-focused builder | Become better at Shipping fast | Full-stack programming | rydham@stanford.edu
 Caleb Ketchum | Project Management, Familiarity with PCBs and breakout boards | Loves building things | Programming projects, team building | Short term memory | cketchum@stanford.edu
 Zaid Akhtar | Design/Frontend/Product | Love designing experiences/systems/things | Full-stack | Busy quarter, caught up in a lot | zaid26@stanford.edu
+
+
+## Links
+[PRD](https://docs.google.com/document/d/1DSFJ-804-Rw1qRl5CA5Q3PiY42QvwVhPpHxPb6t59dg/edit?usp=sharing)
