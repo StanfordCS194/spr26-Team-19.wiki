@@ -10,7 +10,6 @@ Team Logo: 🎮
 Consumers want to be entertained. With AI making it faster to build and ship, we can create an infinite scroll of mini games that users can drop into instantly. Instead of passively watching, people are constantly interacting, moving from one short, lightweight game to the next.
 
 ## Our Team
-| | | | | | 
 |---|---|---|---|---|
 | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Caleb.png?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Annie.PNG?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Tony.jpg?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Rydham.jpg?raw=true" width="130"> | <img src="https://github.com/StanfordCS194/spr26-Team-19/blob/main/headshots/Headshot_Zaid.png?raw=true" width="130"> |
 | Caleb | Annie | Tony | Rydham | Zaid |
