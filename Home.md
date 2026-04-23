@@ -29,5 +29,5 @@ Zaid Akhtar | Design/Frontend/Product | Love designing experiences/systems/thing
 
 
 ## Links
-[PRD](https://docs.google.com/document/d/1DSFJ-804-Rw1qRl5CA5Q3PiY42QvwVhPpHxPb6t59dg/edit?usp=sharing)
-[Customer Discovery Summary](https://docs.google.com/document/d/11xzPymMEFKM-DO9-eqkQ4tPLNmD_8MEd44PMiI1a2aQ/edit?usp=sharing)
+* [PRD](https://docs.google.com/document/d/1DSFJ-804-Rw1qRl5CA5Q3PiY42QvwVhPpHxPb6t59dg/edit?usp=sharing)
+* [Customer Discovery Summary](https://docs.google.com/document/d/11xzPymMEFKM-DO9-eqkQ4tPLNmD_8MEd44PMiI1a2aQ/edit?usp=sharing)
