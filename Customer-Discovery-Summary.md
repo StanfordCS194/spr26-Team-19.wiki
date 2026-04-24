@@ -1,8 +1,8 @@
-**The rationale for determining your target audience (who is the desperate user?)**
+## 1. The rationale for determining your target audience (who is the desperate user?)
 
 Our target audience consists of people who desire to learn NumPy or to improve their existing skills. While anyone who wants to level up their NumPy skills would benefit from our platform, our desperate user is focused on the young adult feeling actively left behind by data science or AI coursework, or the early-career professional grinding out personalized practice to secure a competitive job offer. Traditional learning methods, like sifting through dreadfully dense pages of documentation or doomscrolling through fragmented Stack Overflow answers, are highly inefficient and uninclusive of different learning styles. For instance, NumPy concepts can feel like abstract letters on a screen rather than tangible data manipulations that make sense.
 
-**How did you become more of an expert on this target audience?**
+## 2. How did you become more of an expert on this target audience?
 
 Many of us on the team are or have been this desperate user. To become more of an expert on the target audience, we reflected on our first-hand experiences and known experiences of our peers. We found many issues in common:
 
@@ -13,13 +13,14 @@ Many of us on the team are or have been this desperate user. To become more of a
 
 From such experiences, we concluded that there is a sizable target audience who can benefit from immediate visual feedback, low-stakes failure environment, and engaging bite-sized chunks of progress. 
 
-**How many members of the target audience did you interact with in real time?**
+## 3. How many members of the target audience did you interact with in real time?**
 
 We were able to interact with >10 people in real-time and collect very detailed feedback! 
 
-**What prototypes were you able to get in front of the target audience and how did you measure the response to these prototypes? What type of data were you able to collect in addition to subjective observations?**
+## 4. What prototypes were you able to get in front of the target audience and how did you measure the response to these prototypes? What type of data were you able to collect in addition to subjective observations?**
 
 We were able to get our target audience to interact with a functional prototype! This prototype contained a beginner learning path that covers a substantial amount of NumPy foundational content (heavily based on the official NumPy documentation guide), includes strong visual interactive playgrounds, section specific practice tasks, and a final graded content quiz which connects to a LLM endpoint for new MCQ generation. We measured the first attempt correctness on the final 7 MCQ + coding questions both before and after the individual interacted with our learning path and noted down feedback during live interactions. We also collected data about the participant themselves, including their stage of life and familiarity with NumPy.
 
+## 5. Data collected
 [A tabular display of the data you collected](https://docs.google.com/spreadsheets/d/1vz87k2ttFB0YAys8wSslZwLFf_q__Lm_H-YGj-QZzao/edit?usp=sharing)
 Note: baseline MCQ performance would be 1.25/5 through random guessing as we have four options with one correct choice.
