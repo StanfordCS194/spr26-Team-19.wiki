@@ -1,5 +1,6 @@
 create custom sidebar
 
+[Customer Discovery Summary](https://github.com/StanfordCS194/spr26-Team-19/wiki/Customer-Discovery-Summary)
 
 
 [Annie's page](https://github.com/StanfordCS194/spr26-Team-19/wiki/NEW-PAGE-%E2%80%90-ANNIE)
