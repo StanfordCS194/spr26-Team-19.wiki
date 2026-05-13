@@ -14,6 +14,7 @@ Adapt-Ed is a dynamic educational game for learning high-level libraries like Nu
 * [PRD](https://docs.google.com/document/d/1DSFJ-804-Rw1qRl5CA5Q3PiY42QvwVhPpHxPb6t59dg/edit?usp=sharing)
 * [Customer Discovery Summary](https://docs.google.com/document/d/11xzPymMEFKM-DO9-eqkQ4tPLNmD_8MEd44PMiI1a2aQ/edit?usp=sharing)
 * [Measure For Success](https://docs.google.com/document/d/1FtwWz45SE_eHxoCh-HR944ziKFOzu6F_sHIKmuNZ8xI/edit?usp=sharing)
+* [User Test Plan](https://docs.google.com/document/d/1VSznFVznhEHX-s4etk33fjt4b4fPvXsmqT7wBu6nzqY/edit?usp=sharing)
 
 ## Our Team
 | | | | | |
